@@ -1,0 +1,84 @@
+:root{
+  --bg:#0b0b0c;
+  --panel:#0f0f10;
+  --muted:#9aa0a6;
+  --accent:#e03131;
+  --white:#ffffff;
+  --glass: rgba(255,255,255,0.03);
+  --card:#121214;
+  --max-width:1100px;
+  --radius:12px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;font-family: "Poppins", system-ui, -apple-system, 'Segoe UI', Roboto, "Helvetica Neue", Arial;
+  background:linear-gradient(180deg,#060607 0%, #0b0b0c 100%);color:var(--white);-webkit-font-smoothing:antialiased;
+}
+.container{max-width:var(--max-width);margin:0 auto;padding:24px}
+header.site-header{position:sticky;top:0;backdrop-filter:blur(6px);background:linear-gradient(180deg, rgba(0,0,0,0.35), rgba(0,0,0,0.2));padding:12px 0;z-index:50}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-weight:700;letter-spacing:1px}
+nav.main-nav{display:flex;gap:18px}
+nav.main-nav a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:8px}
+nav.main-nav a.active, nav.main-nav a:hover{background:var(--glass);color:var(--white)}
+.btn{background:var(--accent);color:#fff;padding:10px 14px;border-radius:10px;text-decoration:none;display:inline-block}
+.hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;padding:48px 0}
+.hero .left h1{font-size:40px;margin:0 0 12px}
+.hero .left p{color:var(--muted);margin:0 0 20px}
+.hero .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:14px}
+.programs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:36px 0}
+.program-card{background:var(--card);padding:20px;border-radius:12px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.section{padding:36px 0;border-top:1px solid rgba(255,255,255,0.02)}
+.section h2{margin:0 0 18px}
+.trainers{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
+.testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.footer{border-top:1px solid rgba(255,255,255,0.03);padding:24px 0;margin-top:36px;color:var(--muted)}
+.card-stats{display:flex;gap:12px}
+.stat{background:var(--panel);padding:14px;border-radius:12px;min-width:120px;text-align:center}
+.table{width:100%;border-collapse:collapse;background:transparent}
+.table th,.table td{padding:10px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.03);color:var(--muted)}
+.small{font-size:14px;color:var(--muted)}
+/* Responsive */
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:600px){
+  nav.main-nav{display:none}
+  .grid-3{grid-template-columns:1fr}
+  .container{padding:16px}
+}
+
+/* Dashboard specific */
+.dashboard-layout{display:grid;grid-template-columns:250px 1fr;gap:18px;min-height:80vh}
+.sidebar{background:#071018;padding:20px;border-radius:12px}
+.sidebar a{display:block;color:var(--muted);padding:10px;border-radius:8px;text-decoration:none;margin-bottom:6px}
+.sidebar a.active{color:var(--white);background:linear-gradient(90deg, rgba(255,255,255,0.02), transparent)}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:12px 0}
+.charts{display:grid;grid-template-columns:1fr 420px;gap:18px}
+.cards{display:flex;gap:12px}
+
+/* Login page */
+.auth-wrap{display:grid;place-items:center;min-height:80vh}
+.auth-card{background:var(--panel);padding:28px;border-radius:12px;width:380px}
+.form-group{margin-bottom:12px}
+input[type=text], input[type=password]{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:var(--white)}
+
+/* Utility */
+.kv{display:flex;justify-content:space-between;align-items:center}
+.badge{padding:6px 8px;background:rgba(255,255,255,0.04);border-radius:999px}
+
+/* Simple table for timetable */
+.timetable{width:100%;border-collapse:collapse}
+.timetable th, .timetable td{padding:10px;border:1px solid rgba(255,255,255,0.03);color:var(--muted)}
+
+/* Cards */
+.card-plain{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:16px;border-radius:10px}
+
+/* small screens dashboard */
+@media (max-width:900px){
+  .dashboard-layout{grid-template-columns:1fr}
+  .charts{grid-template-columns:1fr}
+}

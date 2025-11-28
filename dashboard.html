@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Gym — Admin Dashboard</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body style="background: #071018;">
+  <div class="container">
+    <div class="dashboard-layout">
+      <aside class="sidebar">
+        <div style="font-weight:700;margin-bottom:12px">Admin</div>
+        <a href="#" class="active">Dashboard</a>
+        <a href="#">Manage Classes</a>
+        <a href="#">Manage Trainers</a>
+        <a href="#">Timetable</a>
+        <a href="#">Memberships</a>
+        <a href="#">Settings</a>
+      </aside>
+      <section style="padding:18px">
+        <div class="topbar">
+          <h2 style="margin:0">Dashboard</h2>
+          <div style="display:flex;gap:12px;align-items:center">
+            <input placeholder="Search..." style="padding:10px;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--white)">
+            <div class="badge small">Notifications</div>
+          </div>
+        </div>
+
+        <div style="margin-top:18px">
+          <div class="cards">
+            <div class="card-plain"><div class="small">Total Members</div><strong>1,254</strong></div>
+            <div class="card-plain"><div class="small">Active Classes</div><strong>32</strong></div>
+            <div class="card-plain"><div class="small">Trainers</div><strong>14</strong></div>
+            <div class="card-plain"><div class="small">Monthly Revenue</div><strong>$6,800</strong></div>
+          </div>
+
+          <div class="charts" style="margin-top:18px">
+            <div class="card-plain" style="min-height:200px">
+              <h3>Members (last 12 months)</h3>
+              <p class="small">Static chart placeholder — replace with chart library when converting to a dynamic site.</p>
+            </div>
+            <div class="card-plain" style="min-height:200px">
+              <h3>Class Attendance</h3>
+              <p class="small">Bar chart placeholder.</p>
+            </div>
+          </div>
+
+          <div style="margin-top:18px">
+            <h3 style="margin-bottom:8px">Recent Members</h3>
+            <table class="table">
+              <thead><tr><th>Name</th><th>Plan</th><th>Joined</th></tr></thead>
+              <tbody>
+                <tr><td>Ahmed</td><td>Pro</td><td>2025-10-01</td></tr>
+                <tr><td>Mariam</td><td>Starter</td><td>2025-09-20</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+        </div>
+      </section>
+    </div>
+  </div>
+</body>
+</html>
